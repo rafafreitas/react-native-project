@@ -1,0 +1,13 @@
+{
+  "pillText": "v1 · React Native",
+  "kicker": "Bienvenido",
+  "titlePrefix": "Todo listo para ",
+  "titleAccent": "empezar",
+  "subtitle": "Navegación por capas, Redux con persistencia e inicio de sesión con biometría opcional: un flujo simple y actual.",
+  "features": {
+    "redux": { "label": "Redux", "desc": "Estado global" },
+    "auth": { "label": "Auth", "desc": "Sesión segura" },
+    "biometrics": { "label": "Biometría", "desc": "Acceso rápido" }
+  },
+  "footerHint": "Al continuar, accedes al área de inicio de sesión."
+}

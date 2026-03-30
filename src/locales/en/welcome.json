@@ -1,0 +1,13 @@
+{
+  "pillText": "v1 · React Native",
+  "kicker": "Welcome",
+  "titlePrefix": "Everything ready to ",
+  "titleAccent": "start",
+  "subtitle": "Layered navigation, Redux with persistence, and optional biometric login — in a simple, up-to-date flow.",
+  "features": {
+    "redux": { "label": "Redux", "desc": "Global state" },
+    "auth": { "label": "Auth", "desc": "Secure session" },
+    "biometrics": { "label": "Biometrics", "desc": "Faster login" }
+  },
+  "footerHint": "By continuing, you go to the login area."
+}

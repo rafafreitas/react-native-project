@@ -1,0 +1,10 @@
+{
+  "heroLabel": "Home",
+  "heroGreeting": "Hello",
+  "heroSub": "Your session is active.",
+  "defaultUserName": "User",
+  "role": "Authenticated account",
+  "hintTitle": "Tip",
+  "hintBody": "Always use biometrics at sign-in for faster, more secure access.",
+  "logout": "Sign out"
+}

@@ -1,0 +1,10 @@
+{
+  "heroLabel": "Início",
+  "heroGreeting": "Olá",
+  "heroSub": "Sua sessão está ativa.",
+  "defaultUserName": "Usuário",
+  "role": "Conta autenticada",
+  "hintTitle": "Dica",
+  "hintBody": "Sempre utilize a biometria no login para acesso mais rápido e seguro.",
+  "logout": "Sair da conta"
+}

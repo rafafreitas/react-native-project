@@ -1,0 +1,13 @@
+{
+  "pillText": "v1 · React Native",
+  "kicker": "Boas-vindas",
+  "titlePrefix": "Tudo pronto para ",
+  "titleAccent": "começar",
+  "subtitle": "Navegação em camadas, Redux com persistência e opção de login com biometria — em um fluxo simples e atual.",
+  "features": {
+    "redux": { "label": "Redux", "desc": "Estado global" },
+    "auth": { "label": "Auth", "desc": "Sessão segura" },
+    "biometrics": { "label": "Biometria", "desc": "Login rápido" }
+  },
+  "footerHint": "Ao continuar, você acessa a área de login."
+}
