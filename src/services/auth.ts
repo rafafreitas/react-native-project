@@ -7,7 +7,7 @@ export interface LoginResponse {
   };
 }
 
-/** Login mock: aceita qualquer usuário/senha não vazios. */
+/** Mock login: accepts any non-empty username and password. */
 export async function Login(params: {
   username: string;
   password: string;
@@ -15,7 +15,7 @@ export async function Login(params: {
   await new Promise<void>(r => setTimeout(r, 400));
   const { username, password } = params;
   if (!username?.trim() || !password) {
-    throw new Error('Credenciais inválidas');
+    throw new Error('Invalid credentials');
   }
   return {
     data: {

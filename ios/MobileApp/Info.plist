@@ -34,7 +34,7 @@
 		<true/>
 	</dict>
 	<key>NSFaceIDUsageDescription</key>
-	<string>Autenticação biométrica para login seguro.</string>
+	<string>Biometric authentication is used for secure sign-in.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string></string>
 	<key>RCTNewArchEnabled</key>
