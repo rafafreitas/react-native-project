@@ -2,13 +2,13 @@ import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { StyleSheet, Switch, Text, View } from 'react-native';
 import { useIsFocused } from '@react-navigation/native';
 import { useTranslation } from 'react-i18next';
-import { Controller, useForm } from 'react-hook-form';
+import { Controller, useForm, type Resolver } from 'react-hook-form';
 import { yupResolver } from '@hookform/resolvers/yup';
 import * as Yup from 'yup';
 import ReactNativeBiometrics from 'react-native-biometrics';
 import Keychain from 'react-native-keychain';
 
-import { Button, Input } from '@src/components';
+import { Button, Input } from '@src/componentss';
 import { theme } from '@src/constants/theme';
 import { useNavigation } from '@src/hooks/useNavigation';
 import { useAppDispatch, useAppSelector } from '@src/store/hooks';
@@ -43,7 +43,7 @@ export default function LoginForm() {
   const schema = useMemo(
     () =>
       Yup.object({
-        username: Yup.string().required(t('required')),
+        email: Yup.string().required(t('required')),
         password: Yup.string().required(t('required')),
       }),
     [t],
@@ -54,7 +54,7 @@ export default function LoginForm() {
     handleSubmit,
     formState: { errors },
   } = useForm<FormValues>({
-    resolver: yupResolver(schema),
+    resolver: yupResolver(schema) as unknown as Resolver<FormValues>,
     defaultValues: { username: '', password: '' },
   });
 
@@ -171,7 +171,7 @@ export default function LoginForm() {
     if (authenticated.isLogged && isFocused) {
       replace('HomeStack');
     }
-  }, [authenticated.isLogged, isFocused, replace]);
+  }, [authenticated.isLogged, replace]);
 
   const onBiometricSwitch = useCallback(
     (value: boolean) => {
@@ -244,7 +244,7 @@ export default function LoginForm() {
         <Button
           title={t('continue')}
           loading={loading}
-          onPress={handleSubmit(startLoginFlow)}
+          onPress={() => {}}
         />
       </View>
 

@@ -74,7 +74,7 @@ export default function WelcomeScreen() {
         <View style={styles.footer}>
           <Button
             title={t('continue')}
-            onPress={() => replace('AuthStack')}
+            onPress={() => replace('LoginStack' as 'AuthStack')}
             style={styles.cta}
           />
           <Text style={styles.footerHint}>{t('footerHint')}</Text>

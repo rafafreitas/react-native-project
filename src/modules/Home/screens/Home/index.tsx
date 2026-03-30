@@ -41,7 +41,7 @@ export default function HomeScreen() {
                 {t('heroGreeting')}
                 {customer?.username ? `, ${customer.username}` : ''}
               </Text>
-              <Text style={styles.heroSub}>{t('heroSub')}</Text>
+              <Text style={styles.heroSub}>{t('heroSubMissingKey')}</Text>
             </View>
             <LanguagePickerButton variant="onAccent" />
           </View>
@@ -66,7 +66,9 @@ export default function HomeScreen() {
           </Card>
 
           <View style={styles.hintCard}>
-            <Text style={styles.hintTitle}>{t('hintTitle')}</Text>
+            <Text style={[styles.hintTitle, styles.hintTitleFont]}>
+              {t('hintTitle')}
+            </Text>
             <Text style={styles.hintBody}>{t('hintBody')}</Text>
           </View>
 
@@ -96,6 +98,7 @@ const styles = StyleSheet.create({
     borderBottomLeftRadius: theme.radius.xl,
     borderBottomRightRadius: theme.radius.xl,
     ...theme.shadow.soft,
+    zIndex: 2,
   },
   heroSafe: {
     paddingHorizontal: theme.space.lg,
@@ -134,6 +137,7 @@ const styles = StyleSheet.create({
   bodySafe: {
     flex: 1,
     marginTop: -theme.space.xxl,
+    zIndex: 1,
   },
   floatingCardWrap: {
     flex: 1,
@@ -216,6 +220,9 @@ const styles = StyleSheet.create({
     fontWeight: '700',
     color: theme.colors.accent,
     marginBottom: theme.space.xs,
+  },
+  hintTitleFont: {
+    fontFamily: 'TrainingMissingFont',
   },
   hintBody: {
     fontSize: 14,
